@@ -73,21 +73,21 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0-x86_64.txz
+        url: https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0-x86_64.txz
         x-checker-data:
           type: anitya
           project-id: 6141
           url-template: https://github.com/kovidgoyal/calibre/releases/download/v$version/calibre-$version-x86_64.txz
-        sha256: 7627722d7357a35fa5bf5524ea5f9ae2f11a08b46a9ec58d3120aa6412fa700e
+        sha256: 170e9d92f522a9fa0f9d4f66598d0431ebf5fed81c4874131117d132f2d470de
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0-arm64.txz
+        url: https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0-arm64.txz
         x-checker-data:
           type: anitya
           project-id: 6141
           url-template: https://github.com/kovidgoyal/calibre/releases/download/v$version/calibre-$version-arm64.txz
-        sha256: 6c4edc6946a2582281a8759e40b156ae22cf53de357acfc5d8c989205a98661b
+        sha256: 903d7b97ae6eadb3a052139f12aac5747a2f20a28a0cf5a4c1eb106a1a46c4ba
     modules:
       # Required by post-installation script only
       - name: xdg-utils
