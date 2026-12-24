@@ -10,7 +10,10 @@ rename-mime-file: calibre-mimetypes.xml
 rename-icon: calibre-gui
 finish-args:
   - --device=all
-  - --filesystem=host
+  - --filesystem=home
+  - --filesystem=/run/media
+  - --filesystem=/media
+  - --filesystem=/mnt
   - --filesystem=xdg-config/kdeglobals:ro
   - --share=ipc
   - --share=network
